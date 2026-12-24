@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}相談{% endblock %}
+{% block content %}
+<p>Hello World</p>
+{# 仮のリンク。提案機能ができたら、作った相談の番号に飛ばす #}
+<p><a href="{{ url_for('results.show', consultation_id=1) }}">提案結果の画面を見る（仮）</a></p>
+{% endblock %}

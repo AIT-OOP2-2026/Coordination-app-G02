@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}トップ{% endblock %}
+{% block content %}
+<section class="hero">
+  <p>持っている服だけで、今日のコーデを提案します。</p>
+  <a class="button" href="{{ url_for('consult.index') }}">今日のコーデを相談する</a>
+  <p><a href="{{ url_for('items.new') }}">先に服を登録する</a></p>
+</section>
+{% endblock %}
