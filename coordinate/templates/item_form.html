@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}{% if item_id %}服の編集{% else %}服の登録{% endif %}{% endblock %}
+{% block content %}
+<p>Hello World</p>
+{% if item_id %}<p>服の番号：{{ item_id }}</p>{% endif %}
+{% endblock %}

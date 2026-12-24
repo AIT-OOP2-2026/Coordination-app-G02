@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{% endblock %} | ちょっとその服どうなん？</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <a class="app-name" href="{{ url_for('dashboard.index') }}">ちょっとその服どうなん？</a>
+    <nav>
+      <a href="{{ url_for('dashboard.index') }}">トップ</a>
+      <a href="{{ url_for('items.index') }}">クローゼット</a>
+      <a href="{{ url_for('consult.index') }}">相談</a>
+      <a href="{{ url_for('history.index') }}">履歴</a>
+    </nav>
+  </header>
+  <main>
+    <h1>{{ self.title() }}</h1>
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>
